@@ -1,0 +1,17 @@
+{
+  "name": "student_management",
+  "version": "1.0.0",
+  "description": "student management system",
+  "main": "server.js",
+  "scripts": {
+    "test": "node server.js",
+    "dev" : "nodemon server.js"
+  },
+  "author": "saad ahmed",
+   "type" : "module",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0",
+    "nodemon": "^3.1.14"
+  }
+}
